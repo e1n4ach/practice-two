@@ -1,0 +1,10 @@
+{
+  "name": "qpos_strong",
+  "iterations": 1001,
+  "key": "robot_target_qpos",
+  "value": 30.0,
+  "num_envs": 4096,
+  "seed": 1,
+  "episodes": 10,
+  "test_seed": 42
+}

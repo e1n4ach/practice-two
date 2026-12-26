@@ -1,0 +1,82 @@
+[
+  {
+    "episode": 1,
+    "seed": 42,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.007610663577295249,
+    "reward": 1510.284137904644
+  },
+  {
+    "episode": 2,
+    "seed": 43,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.007120364258013951,
+    "reward": 1582.0856730341911
+  },
+  {
+    "episode": 3,
+    "seed": 44,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.003174337587100314,
+    "reward": 1548.0541892051697
+  },
+  {
+    "episode": 4,
+    "seed": 45,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.023545216501872055,
+    "reward": 1306.812305867672
+  },
+  {
+    "episode": 5,
+    "seed": 46,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.010081030711639623,
+    "reward": 1595.0164125561714
+  },
+  {
+    "episode": 6,
+    "seed": 47,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.005006179466015153,
+    "reward": 1634.2196800112724
+  },
+  {
+    "episode": 7,
+    "seed": 48,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.00713980522480751,
+    "reward": 1502.8538623452187
+  },
+  {
+    "episode": 8,
+    "seed": 49,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.00813810857986167,
+    "reward": 1373.500233411789
+  },
+  {
+    "episode": 9,
+    "seed": 50,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.006688810129667455,
+    "reward": 1080.283549785614
+  },
+  {
+    "episode": 10,
+    "seed": 51,
+    "grasp": true,
+    "success": true,
+    "error_m": 0.008964171777948152,
+    "reward": 1594.9035140275955
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "box_target_strong",
+  "iterations": 1001,
+  "key": "box_target",
+  "value": 40.0,
+  "num_envs": 4096,
+  "seed": 1,
+  "episodes": 10,
+  "test_seed": 42
+}

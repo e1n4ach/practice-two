@@ -1,0 +1,6 @@
+﻿experiment,change,command,iterations,mean_reward,seconds,SR,SR_percent,grasps,checkpoint,behavior,delta_reward,delta_SR_pp
+baseline,—,,1001,1401.663818359375,4512.346727371216,10/10,100,10,model_1000.pt,,0.0,0
+max_iters_500,MAX_ITERS = 500,,500,1361.16650390625,2323.8358113765717,8/10,80,10,model_499.pt,,-40.497314453125,-20
+box_target_strong,env_cfg.reward_config.scales.box_target = 40.0,,1001,1038.2645263671875,4491.171004295349,0/10,0,0,model_1000.pt,,-363.3992919921875,-100
+qpos_strong,env_cfg.reward_config.scales.robot_target_qpos = 30.0,,1001,4532.47021484375,3754.7999637126923,0/10,0,0,model_1000.pt,,3130.806396484375,-100
+no_floor_collision_2_5,env_cfg.reward_config.scales.no_floor_collision = 2.5,,1001,1622.498046875,4329.765338897705,9/10,90,10,model_1000.pt,,220.834228515625,-10

@@ -1,0 +1,6 @@
+{
+  "checkpoint": "model_750.pt",
+  "prior_seconds_estimated": 3128.7367520332336,
+  "method": "TensorBoard wall time span before interruption",
+  "remaining_iterations": 250
+}

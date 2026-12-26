@@ -1,0 +1,10 @@
+{
+  "name": "baseline",
+  "iterations": 1001,
+  "key": null,
+  "value": null,
+  "num_envs": 4096,
+  "seed": 1,
+  "episodes": 10,
+  "test_seed": 42
+}

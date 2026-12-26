@@ -1,0 +1,10 @@
+{
+  "name": "no_floor_collision_2_5",
+  "iterations": 1001,
+  "key": "no_floor_collision",
+  "value": 2.5,
+  "num_envs": 4096,
+  "seed": 1,
+  "episodes": 10,
+  "test_seed": 42
+}
